@@ -36,7 +36,7 @@ You can test your custom profile by pasting it at the very end of &lt;code&gt;pr
         -->
         <deviceDescription name="UPNP_AV_MediaServer_1.0.default.xml"/>
         
-        <!-- The audio/photo/video container id TVersity should use --> 
+        <!-- The audio/photo/video container id TVersity should use 
              The default is 1 for audio, 2 for photo, 3 for video - devices that rely on different values change this.
              The ability to set these values allow easy bindings of remote control functions to the audio/photo/video navigation menus.
              A value of "null" will hide that section completely.
