@@ -6,7 +6,7 @@ You can test your custom profile by pasting it at the very end of &lt;code&gt;pr
 
 ## Example
 
-'''html
+```html
 
 <profile id="<some GUID>">
         <friendlyName>Zulu Device</friendlyName>
@@ -185,20 +185,20 @@ You can test your custom profile by pasting it at the very end of &lt;code&gt;pr
 
 	</mimetypeList>
 </profile>
-'''
+```
 
-== Profile Inheritance ==
+## Profile Inheritance
 In some cases it is desirable to define a new profile by inheriting an existing one and overriding a few of the properties. This can be done in the following way:
-&lt;pre&gt;
-&lt;profile id=&quot;&lt;some GUID&gt;&quot; inherits=&quot;&lt;some other GUID&gt;&quot;&gt;
+```html
+<profile id="<some GUID>" inherits="<some other GUID>">
 ....
-&lt;/profile&gt;
-&lt;/pre&gt;
+</profile>
+```
 
-== Supported Mime Types ==
+## Supported Mime Types
 
-=== Audio ===
-&lt;pre&gt;
+### Audio
+```
 audio/L16 - pcm
 audio/x-aiff - aif
 audio/x-aiff - aifc
@@ -231,15 +231,17 @@ audio/x-ms-wma - wma
 audio/x-ms-asf - wma
 audio/x-matroska - mka
 audio/x-flac - flac
-audio/x-ape&quot; - Monkey Audio (ape)
+audio/x-ape - Monkey Audio (ape)
 audio/x-mpc - Musepack (mpc)
 application/x-shorten - Shorten Audio (shn)
 audio/AMR - amr
+```
 
 Tracker file formats (created by musicians by gathering different instruments and mixing them)
 Directshow filter is at http://dsp-worx.de/?n=8
 More info about these files and many samples at http://www.modarchive.com
 
+```
 audio/x-mod - mod
 audio/x-mo3 - mo3
 audio/x-it - it
@@ -247,16 +249,16 @@ audio/x-xm - xm
 audio/x-s3m - s3m
 audio/x-mtm - mtm
 audio/x-umx - umx
-&lt;/pre&gt;
+```
 
-==== Video ====
-&lt;pre&gt;
+### Video
+```
 application/x-ms-asf - asf
 video/x-ms-wmv - wmv
 video/x-ms-wm - wm
 video/x-ms-asf - wmv
 video/x-msvideo - avi
-video/x-msvideo&quot; },	// We should use video/x-divx (although it is not the official mime type) since we need it to be different from the AVI mime and we found no official mime provided by divx, however the extension is also used for regular avi files s - divx
+video/x-msvideo - We should use video/x-divx (although it is not the official mime type) since we need it to be different from the AVI mime and we found no official mime provided by divx, however the extension is also used for regular avi files s - divx
 video/x-la-asf - lsf
 video/x-la-asf - lsx
 video/quicktime - mov
@@ -284,10 +286,10 @@ video/x-bin - BIN CD Image (bin) - Karaoke CD image with a CDG and mp3 file in i
 video/x-flv - flv
 video/flv - flv
 misc/ultravox - uvox
-&lt;/pre&gt;
+```
 
-==== Photo ====
-&lt;pre&gt;
+### Photo
+```
 image/x-cmu-raster - ras
 image/x-rgb - rgb
 image/tiff - tif, tiff
@@ -306,8 +308,10 @@ image/x-portable-bitmap - pbm
 image/x-portable-graymap - pgm
 image/x-portable-anymap - pnm
 image/x-portable-pixmap - ppm
+```
 
 Digital camera raw image formats (mime type created by us just to have something reasonable)
+```
 image/x-crw - crw (Canon)
 image/x-cr2 - cr2 (Canon)
 image/x-nef - nef (Nikon)
@@ -322,10 +326,10 @@ image/x-dcr - dcr (Kodak)
 image/x-kdc - kdc (Kodak)
 image/x-arw - arw (Sony)
 image/x-raw - raw (Panasonic and Leica)
-&lt;/pre&gt;
+```
 
-==== Meta formats ====
-&lt;pre&gt;
+### Meta formats
+```
 audio/x-mpegurl - m3u
 audio/x-scpls - pls
 application/xml - xml
@@ -341,14 +345,14 @@ video/x-ms-wmx - wmx
 audio/x-ms-wax - wax
 application/vnd.ms-wpl - wpl
 application/x-pn-realaudio - ram
-&lt;/pre&gt;
+```
 
-== Supported Codec Code Names ==
+## Supported Codec Code Names
 For lack of an inclusive and conclusive standard for codec code names, TVersity follows the codes defined in the [http://ffmpeg.org ffmpeg] header files. 
 
 Here are some common video codes:
 
-&lt;pre&gt;
+```
 MPEG1VIDEO
 MPEG2VIDEO
 H261
@@ -364,10 +368,10 @@ H264
 XVID
 VP6
 VP6F
-&lt;/pre&gt;
+```
 
 Here are some common audio codes:
-&lt;pre&gt;
+```
 MP2
 MP3
 AAC
@@ -399,4 +403,4 @@ S24LE
 S24BE
 24LE
 U24BE
-&lt;/pre&gt;
+```
