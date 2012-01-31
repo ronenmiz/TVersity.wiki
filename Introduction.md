@@ -13,11 +13,13 @@ In summary, TVersity transforms any device that can play just one audio, video a
 ## Creating and Maintaining a Device Profile ##
 
 TVersity offers two method for adding a profile for a new device:
+
 * Device certification by TVersity - Device manufacturers can commission TVersity to create the profile and maintain it on an ongoing basis.
 * Do it yourself - Alternatively, you can create a profile yourself, submit it to TVersity and maintain it in light of changes to your device and/or to TVersity.
 
 ### Device Certification by TVersity ###
 While TVersity inter-operates with devices using industry standards, we also recognize the value of tight integration of hardware, software and services. In order to achieve that TVersity offers certification services to device manufacturers. These services are intended to ensure a superior user experience at launch and beyond it and include the following elements:
+
 * Device Profile - Create a device profile, include it in all future distributions of TVersity, and make it visible and selectable in the GUI.
 * Initial Testing - QA testing of the profile and the overall user experience. A report will be submitted by TVersity with findings and recommendations.
 * Ongoing Testing - Ensuring compatibility with the device when new TVersity releases are made.
@@ -36,6 +38,7 @@ As an alternative to certification, vendors may choose to create and maintain th
 * It is your responsibility to maintain the profile when new TVersity releases are made and when you make firmware updates.
 
 Please note the following:
+
 * TVersity will do a best effort to include your device profile as soon as it makes a new release. However TVersity is not required to do so and is entitled to suspend inclusion of existing profiles at any point and for any reason.
 * Due to the absence of official testing and certification, compatibility with TVersity, beyond the compliance to the same industry standards, may not be claimed.
 * The structure and format of the profile document is owned exclusively by TVersity. By submitting a profile to TVersity you agree to shared ownership of the information pertaining to your device which is included in the profile.
