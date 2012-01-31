@@ -105,7 +105,7 @@ The following properties are provided only for Internet media assuming the media
 |res@bitsPerSample  |	See remarks |	didl-lite |	Will always have a value for both local and Internet media unless the media file was corrupt or malformed. Typically equal to 16.
 |res@nrAudioChannels | 	See remarks |	didl-lite |	Will always have a value for both local and Internet media unless the media file was corrupt or malformed. Typically 1 or 2.
 |res@audioBitrate |	No |		|Audio bitrate in bytes/seconds of the encoding of the resource. For audio items it is same as bitrate, for video items it is not.
-|res@ audioCodec |	No |		|The audio codec for examples mp3, aac, vorbis, etc. List of possible values is available at: http://wiki.tversity.com/index.php/TVersity_RSS_extensions
+|res@ audioCodec |	No |		|The audio codec for examples mp3, aac, vorbis, etc. List of possible values is available at: [[TVersity RSS extensions]]
 
 ===musicTrack : audioItem === 
 |=Property Name |=Always exists |=Name Space |=Remarks
@@ -126,9 +126,9 @@ The audioBroadcast class is used for live Internet radio stations. There are no 
 |res@nrAudioChannels| 	See remarks|	didl-lite|	Will always have a value for both local and Internet media unless the media file was corrupt or malformed. Typically 1 or 2.
 |res@resolution| 	See remarks|	didl-lite|	Will always have a value for both local and Internet media unless the media file was corrupt or malformed.
 |res@audioBitrate|	No|	|	Audio bitrate in bytes/seconds of the encoding of the resource. For audio items it is same as bitrate, for video items it is not.
-|res@ audioCodec|	No|	|	The audio codec for examples mp3, aac, vorbis, etc. List of possible values is available at: http://wiki.tversity.com/index.php/TVersity_RSS_extensions
+|res@ audioCodec|	No|	|	The audio codec for examples mp3, aac, vorbis, etc. List of possible values is available at: [[TVersity RSS extensions]]
 |res@videoBitrate|	No|	|	Video bitrate in bytes/seconds of the encoding of the resource. 
-|res@videoCodec|	No|	|	The video codec for examples h264,mpeg2, etc. List of possible values is available at: http://wiki.tversity.com/index.php/TVersity_RSS_extensions
+|res@videoCodec|	No|	|	The video codec for examples h264,mpeg2, etc. List of possible values is available at: [[TVersity RSS extensions]]
 |res@videoFPS|	No|	|	Frames per second in fraction (numerator/denominator) format, for example: 30000/1001
 
 ===videoBroadcast: videoItem ===
