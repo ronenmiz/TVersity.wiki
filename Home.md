@@ -2,6 +2,6 @@
 
 * [[Introduction]] 
 * [[A Technical Specification of a Device Profile]]
-* [[Content Directory Metadata]] - need to update
+* [[Content Directory Metadata]]
 * [[TVersity Interoperability Guidelines]]
 * [[TVersity RSS extensions]]
