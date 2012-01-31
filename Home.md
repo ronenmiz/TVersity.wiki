@@ -23,5 +23,5 @@ Note that, due to spam and vandalism, you must have an account to edit this Wiki
 * [[TVersity RSS extensions]]
 
 ## For Developers ##
-* [[TVersity Server HTTP Query API|http://tversity.com/doc/group___h_t_t_p___q_u_e_r_y___a_p_i.html]]
+* [[TVersity Server HTTP Query API|http://ronenmiz.github.com/TVersity/group___h_t_t_p___q_u_e_r_y___a_p_i.html]]
 * [[Content Directory Metadata]]
