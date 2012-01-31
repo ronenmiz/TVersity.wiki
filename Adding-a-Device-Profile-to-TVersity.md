@@ -1,4 +1,6 @@
-# Introduction
+# Adding a Device Profile to TVersity
+
+## Introduction
 
 One unique aspect of the TVersity Media Server is its ability to deliver content to any given device in a format that is supported by that device. In order to achieve that, TVersity makes use of device profiles, which include a description of the media formats and codecs supported by that device. When a device first establishes a connection to TVersity, it is matched against all known profiles, and once identified all future requests by that device will be served with content that conforms to that profile.
 
