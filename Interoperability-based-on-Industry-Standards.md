@@ -12,7 +12,7 @@ The TVersity media server supports the following industry standards for interope
 
 * '''Windows Media Center hosted HTML''' - Devices and computers supporting Microsoft Windows Media Center hosted HTML or other compatible software. 
 
-* '''REST API''' - For client devices that wish to build a custom user interface around a REST API. The TVersity REST API closely resembles the UPnP A/V standard with the exception that it makes use of REST instead of SOAP (for more information please check: [[http://tversity.com/doc/group___h_t_t_p___q_u_e_r_y___a_p_i.html | TVersity Server HTTP Query API]]).
+* '''REST API''' - For client devices that wish to build a custom user interface around a REST API. The TVersity REST API closely resembles the UPnP A/V standard with the exception that it makes use of REST instead of SOAP (for more information please check: [[TVersity Server HTTP Query API|http://tversity.com/doc/group___h_t_t_p___q_u_e_r_y___a_p_i.html]]).
 
 == On-the-fly Transcoding of personal and Internet media ==
 One of the unique capabilities of the TVersity Media Server is its ability to adapt media on the fly for any given target device. This requires knowledge of the device capabilities, and the media characteristics, and by correlating the two TVersity will either serve the media as is, proxy it or convert and proxy it.
