@@ -8,8 +8,9 @@ The header read operation is done using HTTP range requests (if possible) and wi
 
 Publishers that wish to avoid header read operation can add to their RSS feeds additional metadata. This document describes this metadata.
 
+
 ## RSS extensions
-TVersity adds some attributes to the //<enclosure>// element and //<media:content>// element. When using the TVersity extensions, you must add a namespace declaration as the second line in your feed xml, like this:
+TVersity adds some attributes to the &lt;enclosure&gt; element and &lt;media:content&gt; element. When using the TVersity extensions, you must add a namespace declaration as the second line in your feed xml, like this:
 
 ```html
 <rss xmlns:tversity="http://tversity.com/schemas/podcast-1.0.xsd" version="2.0">
@@ -17,7 +18,7 @@ TVersity adds some attributes to the //<enclosure>// element and //<media:conten
 
 
 ### enclosures
-The [[http://cyber.law.harvard.edu/rss/rss.html | RSS 2.0 standard]] added support for media enclosures, this enabled the podcast revolution to emerge, initially for audio only and later on for video as well. Here is an example of an enclosure element, taken from the standard:
+The [[RSS 2.0 standard|http://cyber.law.harvard.edu/rss/rss.html]] added support for media enclosures, this enabled the podcast revolution to emerge, initially for audio only and later on for video as well. Here is an example of an enclosure element, taken from the standard:
 
 ```html
 <enclosure url="http://www.scripting.com/mp3s/weatherReportSuite.mp3" length="12216320" type="audio/mpeg" />
