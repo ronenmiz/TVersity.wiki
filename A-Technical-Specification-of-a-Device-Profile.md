@@ -3,8 +3,7 @@ The following is a profile for a device that can play only MP3 audio, MPEG1/2 vi
 
 This profile is designed to serve as an example and does not represent any specific device, for the purpose of this example we will assume the device identities itself as Zulu and provides this identification in the user agent header of each HTTP request it makes. 
 
-{{{
-#!html
+```html
 
 <profile id="<some GUID>"> 
     <friendlyName>Zulu Device</friendlyName> 
@@ -45,4 +44,4 @@ This profile is designed to serve as an example and does not represent any speci
 		<mimetype value="video/mp2t"/><!-- MPEG2 transport stream video format--> 
 	</mimetypeList> 
 </profile>
-}}}
+```
