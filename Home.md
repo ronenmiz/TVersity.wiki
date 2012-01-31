@@ -8,7 +8,6 @@ Note that, due to spam and vandalism, you must have an account to edit this Wiki
 
 ## Getting started with TVersity ##
 
-* [[Introduction]]
 * [[TVersity FAQ|http://tversity.com/support/faq/]]
 * [[Quick Start Guide|http://tversity.com/support/quickstart/]]
 * [[Release Notes|http://tversity.com/support/releasenotes/]]
