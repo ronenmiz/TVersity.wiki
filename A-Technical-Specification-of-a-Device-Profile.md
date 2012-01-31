@@ -1,4 +1,4 @@
-= A Technical Specification of a Device Profile =
+# A Technical Specification of a Device Profile
 The following is a profile for a device that can play only MP3 audio, MPEG1/2 video (standard definition) and display JPEG photos. 
 
 This profile is designed to serve as an example and does not represent any specific device, for the purpose of this example we will assume the device identities itself as Zulu and provides this identification in the user agent header of each HTTP request it makes. 
