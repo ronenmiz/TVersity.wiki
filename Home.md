@@ -17,6 +17,7 @@ Note that, due to spam and vandalism, you must have an account to edit this Wiki
 * [[TVersity Interoperability Guidelines]]
 * [[Adding a Device Profile to TVersity]]
 * [[A Technical Specification of a Device Profile]]
+* [[Submitting a device profile|http://form.jotform.com/form/10300056163]]
 
 ## For Publishers ##
 
