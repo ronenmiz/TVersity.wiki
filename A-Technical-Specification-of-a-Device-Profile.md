@@ -184,6 +184,16 @@ You can test your custom profile by pasting it at the very end of &lt;code&gt;pr
 	    <mimetype value="video/mp2t"/><!-- MPEG2 transport stream video format -->
 
 	</mimetypeList>
+
+	<!-- The subtitles properties supported by the device.
+	     Any combination of these properties is allowed.
+	     (This feature is disabled by default and relevant only to select enterprise clients)
+
+	     asVideoStream="true/false" - available subtitles for a media will be encoded as a separate video stream (false by default)
+	     asDec="true/false" - available subtitles for a media will be listed in the description format (false by default)
+	     asRes="true/false" - available subtitles for a media will be provided in the resource format (false by default)
+	-->
+	<subtitles asVideoStream="false" asDesc="false" asRes="false"></subtitles>
 </profile>
 ```
 
