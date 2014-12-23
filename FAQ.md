@@ -9,7 +9,7 @@
 
 #### What is the TVersity Media Server?
 
-The TVersity Media Server lets you manage your Internet and home media and create your personalized lineup of channels, or as we call it your Personal Entertainment Guide (PEG). It then serves this media to a multitude of networked devices in the home or on the go, overcoming their inherent limitations by doing all the necessary conversions on the fly, and thus making your media available anywhere, anytime and on any device. It comes in two editions, a free edition and a more advanced [pro edition](/pro).
+The TVersity Media Server lets you manage your Internet and home media and create your personalized lineup of channels, or as we call it your Personal Entertainment Guide (PEG). It then serves this media to a multitude of networked devices in the home or on the go, overcoming their inherent limitations by doing all the necessary conversions on the fly, and thus making your media available anywhere, anytime and on any device. It comes in two editions, a free edition and a more advanced [pro edition](http://tversity.com/pro).
 
 #### What is the TVersity Screen Server?
 
@@ -17,7 +17,7 @@ The TVersity Screen Server lets you mirror your computer screen and / or play yo
 
 #### What devices are supported by the TVersity servers?
 
-Please see [this](/support/devices).
+Please see [this](http://tversity.com/support/devices).
 
 #### Does TVersity Media Server support both streaming and downloading of mutimedia content? How about live content versus on-demand content?
 
@@ -25,11 +25,11 @@ TVersity can stream live or on-demand content over many different streaming prot
 
 #### What about premium content?
 
-TVersity Media Server Pro supports many premium content sites inclduing Hulu. A full list of supported sites is available [here](/support/premium-websites/). The TVersity Screen Server supports anything that is displayed on your computer screen including full screen games and full screen web videos from any source.
+TVersity Media Server Pro supports many premium content sites inclduing Hulu. A full list of supported sites is available [here](http://tversity.com/support/premium-websites/). The TVersity Screen Server supports anything that is displayed on your computer screen including full screen games and full screen web videos from any source.
 
 #### I am a content owner /  publisher / distributer / podcaster / vlogger, how can I make my content easily accessible to TVersity users from their Television?
 
-You can integrate 1-click subscription button in your websites, just like you would for an RSS reader or Podcast manager (AKA Podcatcher). More information is available [here](/partner/#publisher). Most importantly you should offer RSS feeds (or some other syndication format) so that users can subscribe to your content and receive updates automatically.
+You can integrate 1-click subscription button in your websites, just like you would for an RSS reader or Podcast manager (AKA Podcatcher). More information is available [here](http://tversity.com/partner/#publisher). Most importantly you should offer RSS feeds (or some other syndication format) so that users can subscribe to your content and receive updates automatically.
 
 #### What about personal media, i.e. content located on a hard drive?
 
@@ -81,7 +81,7 @@ The TVersity Media Server can display subtitles only when the media is transcode
 
 #### What are the main features of the TVersity Medi Server?
 
-Please refer to the [Features](/download/features/) page for more information about the current release. 
+Please refer to the [Features](http://tversity.com/download/features/) page for more information about the current release. 
 
 <a name="mshare-faq"></a>
 #### Can I managed my shared media and URLs from the command line?
@@ -138,7 +138,7 @@ If you do not remember the exact URL, use the command `MShare -L` to list all th
 
 #### I have shared many audio and video URLs, can I somehow organize them so it is easier to find what I want when I navigate my media on my TV?
 
-Yes, TVersity supports URL tagging, to learn more please read our [URL Tagging Guide](/support/tagging).
+Yes, TVersity supports URL tagging, to learn more please read our [URL Tagging Guide](http://tversity.com/support/tagging).
 
 #### What about updating the media library with changes made to files and folders that were previously added?
 
@@ -340,11 +340,11 @@ Unfortunately, many devices won't play files larger than 4GB (and sometimes even
 
 Please use our support forums to report bugs or contact our support via our website.
 
-#### Playing [premium web content](/support/premium-websites/) fails
+#### Playing [premium web content](http://tversity.com/support/premium-websites/) fails
 
 Premium web content requires the Pro version, so please first make sure you are not using the free version. If you still have issues, note that TVersity requires Flash plugin for Firefox/Safari/Opera to be installed, you can get it [here](http://get.adobe.com/flashplayer/otherversions/). Once installed, restart sharing via the TVersity GUI and try again.
 
-#### I cannot watch some of the videos from the [premium web sites](/support/premium-websites/) because they require age verification
+#### I cannot watch some of the videos from the [premium web sites](http://tversity.com/support/premium-websites/) because they require age verification
 
 In most cases registering to these sites eliminates the need to do age verification on a per video basis. If you have such a user account, TVersity may be able to log in to your account on your behalf, and this will allow you to play these videos.
 
