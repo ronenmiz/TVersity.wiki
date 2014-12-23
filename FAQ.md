@@ -1,16 +1,3 @@
----
-author: admin
-comments: true
-date: 2008-07-03 04:47:24+00:00
-layout: page
-slug: faq
-title: Frequently Asked Questions
-wordpress_id: 12
----
-
-	
-
-
 ### Table of Contents
 
 * [General FAQ](#general-faq)
