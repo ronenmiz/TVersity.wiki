@@ -1,15 +1,15 @@
 # Home
 
-## Welcome to the TVersity Wiki
+## Welcome to the TVersity Media Servers Wiki
 
-We would appreciate any knowledge you can contribute, for that is what the Wiki concept is all about.
+The TVersity Media Server stream personal and web media, including premium web content, from your PC to TV and mobile (via DLNA / Web).
 
-Note that, due to spam and vandalism, you must have an account to edit this Wiki and your email address must be confirmed.
+The TVersity Screen Server mirror your PC screen, including full-screen games, videos and ANY web content, to TV and mobile (via DLNA / Web).
 
 ## Getting started with TVersity ##
 
-* [[FAQ]]
 * [[Quick Start Guide|http://tversity.com/support/quickstart/]]
+* [[FAQ]]
 * [[Release Notes|http://tversity.com/support/releasenotes/]]
 * [[Additional Support Resources|http://tversity.com/support/]]
 
@@ -17,7 +17,7 @@ Note that, due to spam and vandalism, you must have an account to edit this Wiki
 * [[TVersity Interoperability Guidelines]]
 * [[Adding a Device Profile to TVersity]]
 * [[A Technical Specification of a Device Profile]]
-* [[Submitting a device profile|http://form.jotform.com/form/10300056163]]
+* [[Submitting a device profile|http://tversity.com/support/device-profile-contribution/]]
 
 ## For Publishers ##
 
